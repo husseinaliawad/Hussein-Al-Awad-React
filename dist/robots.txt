@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://husseinaliawad.github.io/sitemap.xml

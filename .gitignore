@@ -1,0 +1,5 @@
+node_modules/
+.ssr/
+offline/
+.DS_Store
+*.local
